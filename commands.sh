@@ -12,6 +12,7 @@ sudo systemctl stop k3s
 
 # Verify from the server
 kubectl get nodes -o wide
+kubectl get pods -o wide
 
 # full uninstall
 sudo /usr/local/bin/k3s-uninstall.sh
